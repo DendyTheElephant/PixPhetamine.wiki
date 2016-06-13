@@ -1,1 +1,32 @@
-Welcome to the PixPhetamine wiki!
+# Bienvenue dans le projet Pixphetamine!
+![Sans titre.png](https://bitbucket.org/repo/na6B6g/images/3677371872-Sans%20titre.png)
+
+Le projet **Pixphetamine** est un projet visant à développer à des buts éducatifs/expérimentaux un moteur de rendu moderne et intelligent en utilisant OpenGL 3.3 / GLSL 330 et C++11.
+
+Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [que voici](Documentation), bonne lecture.
+
+## Collaborateurs:
+```
+Daniel Huc (aka DendyTheElephant) - Initiateur du projet
+```
+
+## Philosophie C++:
+La pratique 
+
+## C++ Architecture tricks and choices:
+```
+#!c++
+int main(int argc, char* argv[]) {
+    return EXIT_SUCCESS;
+}
+```
+
+## Game specifications (Gameplay, models, level editing, ....):
+
+## Game Design philosophy:
+
+
+## TODO List or Improvements
+```
+```
+
