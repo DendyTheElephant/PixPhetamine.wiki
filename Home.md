@@ -10,23 +10,3 @@ Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [qu
 Daniel Huc (aka DendyTheElephant) - Initiateur du projet
 ```
 
-## Philosophie C++:
-La pratique 
-
-## C++ Architecture tricks and choices:
-```
-#!c++
-int main(int argc, char* argv[]) {
-    return EXIT_SUCCESS;
-}
-```
-
-## Game specifications (Gameplay, models, level editing, ....):
-
-## Game Design philosophy:
-
-
-## TODO List or Improvements
-```
-```
-
