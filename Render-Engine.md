@@ -1,17 +1,17 @@
 # Looks like
 For low-poly design, with tons of post-process effects (deferred shading), gorgeous lights, fast and easily adaptable.
 
-Powers to the shaders:
-[GI low-poly style with shaders](https://www.youtube.com/watch?v=gU4ntL83ET8)
-[With a few blurring passes](https://www.youtube.com/watch?v=jY9zvPPh95M)
+Powers to the shaders:  
+[GI low-poly style with shaders](https://www.youtube.com/watch?v=gU4ntL83ET8)  
+[With a few blurring passes](https://www.youtube.com/watch?v=jY9zvPPh95M)  
 
-Easy to use style:
-[Textured low-poly](https://www.youtube.com/watch?v=ojU_P3jdeqw)
+Easy to use style:  
+[Textured low-poly](https://www.youtube.com/watch?v=ojU_P3jdeqw)  
 
-Other indie gems of simplicity and gorgeousness:
-[Rendering from Indie Master](https://www.youtube.com/watch?v=9ytwNUMdbcE)
-[Other masterpiece of purity](https://www.youtube.com/watch?v=mU3nNT4rcFg)
-(Think about WoW... it's very low designed meshes...)
+Other indie gems of simplicity and gorgeousness:  
+[Rendering from Indie Master](https://www.youtube.com/watch?v=9ytwNUMdbcE)  
+[Other masterpiece of purity](https://www.youtube.com/watch?v=mU3nNT4rcFg)  
+(Think about WoW... it's very low designed meshes...)  
 
 # Philosophy
 ## Low Level Wrapping Rendering
