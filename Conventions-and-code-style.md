@@ -21,11 +21,12 @@ Think about IntelliSense...
 a_* : Argument. Use it in the arguments variables of prototypes, (not in the prototypes of header declarations!)
 m_* : Member class variable (as french "attributs"). Each this->var must beginning with m_!
 ```
+Please, don't use names like `pxInt a;` even in formulas, prefer explicit and long names! (Math language is very poor documented and typed with too much of obscure syntax!!!)
 
 ## Aliases
 The use of basic types is prohibited: size in memory of int/float and whatsoever is platform dependent, so instead better use non standard types like GLint from openGL (fixed-size and implicit casting) or from glm! 
-Aliases are also used (defined in HInternalTypes.h), to prevent multiple modifications if type implementation will change among time.
-For example MatPhetamine::
+Aliases are also used (defined in HInternalTypes.h), to prevent multiple modifications if type implementation will change along time.
+`pxVec3f MatPhetamine::normalize(pxVec3f const& vector)` is actually function pointer to `vec3<float> glm::normalize(vec3<float>)` So if the implementation of overused function may change, prefer create and use a reference of core function and write it in HInternalTypes.h!
 
 ## Loops
 
