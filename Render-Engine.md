@@ -14,6 +14,9 @@ Other indie gems of simplicity and gorgeousness:
 (Think about WoW... it's very low designed meshes...)  
 
 # Philosophy
+Quick and **simple** introduction to Render Engines [here](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)  
+OpenGL/SDL because cross platform (Unix gaming power)  
+
 ## Low Level Wrapping Rendering
 
 # Architecture 
