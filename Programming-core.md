@@ -34,7 +34,7 @@ engine programming. We try to do our best!
 ### 1.1.2 Macros
 
 ## 1.2 Error handling
-### 1.2.1 The expected, the unexpected and the ugly
+### 1.2.1 The expected, the unexpected and the warn
 ### 1.2.2 Why don't use Exceptions?
 
 ## 1.3 Memory management
@@ -42,7 +42,7 @@ engine programming. We try to do our best!
 
 
 
-# 2 - GLSL or the GPU side of the moon
+# 2 - GLSL the GPU side
 
 ## 2.1 Paralellization matters
 
