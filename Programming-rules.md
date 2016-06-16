@@ -1,4 +1,4 @@
-![ClarityComesFirst.jpg](https://bitbucket.org/repo/na6B6g/images/197341776-ClarityComesFirst.jpg)
+![ClarityComesFirst.jpg](https://bitbucket.org/repo/na6B6g/images/1990121355-ClarityComesFirst.jpg)
 
 # 1 - Clarity comes first
 ## 1.1 Philosophy
