@@ -2,7 +2,7 @@
 
 > "What is an engine?  
 Programmer's view: – A complex set of software modules, painstakingly created to enable accurate real-time rendering of large sets of 3D-data on our target platform(s)  
-Artist's view: – A black box created by incomprehensible, color blind geeks, that somehow always renders my artwork incorrectly" 
+Artist's view: – A black box created by incomprehensible, color blind geeks, that somehow always renders my artwork incorrectly"  
 [Camilla Berglund](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)
 
 
