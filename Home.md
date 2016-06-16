@@ -7,6 +7,7 @@ Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [qu
 
 ## Collaborateurs:
 ```
-Daniel Huc (aka DendyTheElephant) - Initiateur du projet
+Daniel Huc (aka DendyTheElephant)
+Henry Lefèvre (aka Henry38)
 ```
 
