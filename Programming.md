@@ -14,9 +14,10 @@
 
 ```
 !!Disclaimer:!!  
-Senior programmer, please understand that we are just junior devs (coming from school).  
-So here we will discuss about our researches and our thoughts about the render engine programming.  
-We try to make our best!
+Senior programmer, please understand that we are junior
+devs (just coming from school). So, here we will discuss  
+about our researches and our thoughts about the render 
+engine programming. We try to do our best!
 ```
 > If you think it's simple, then you have misunderstood the problem.  
 Bjarne Stroustrup
