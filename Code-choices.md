@@ -1,3 +1,5 @@
+![CodeParadigm.png](https://bitbucket.org/repo/na6B6g/images/555103041-CodeParadigm.png)
+
 ##### Table of Contents  
 [1 - Will look like](#1-will-look-like)  
 [2 - Philosophy](#2-philosophy)  
@@ -12,16 +14,27 @@
 3.3 Post process specifications
 .. TODO
 
-![CodeParadigm.png](https://bitbucket.org/repo/na6B6g/images/555103041-CodeParadigm.png)
+> If you think it's simple, then you have misunderstood the problem.  
+Bjarne Stroustrup
 
-# 1 Precomputation
-## 1.2 Inline
-## 1.3 Macros
-## 1.4 Initialization 
+# 1 C++ and the CPU side
 
-# 2 Error handling
-## 2.1 Why don't use Exceptions?
+## 1.1 Compile time
+### 1.1.1 To inline or not to inline? That is the compiler's question!
+### 1.1.2 Macros
 
-# 3 Memory management
-## 3.1 Custom smart pointers
+## 1.2 Error handling
+### 1.2.1 The expected, the unexpected and the ugly
+### 1.2.2 Why don't use Exceptions?
+
+## 1.3 Memory management
+### 1.3.1 Custom smart pointers
+
+
+
+# 2 GLSL and the GPU side of the moon
+
+## 2.1 Paralellization matters
+
+## 2.2 From CPU-limited to GPU-limited
 
