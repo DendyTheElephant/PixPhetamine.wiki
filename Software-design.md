@@ -1,3 +1,5 @@
+![Architecture.png](https://bitbucket.org/repo/na6B6g/images/2825916946-Architecture.png)
+
 # Ideas
 [Game Design Patterns](http://gameprogrammingpatterns.com/contents.html)  
 Specific Render engine modern patterns (See Render Engine section)  
