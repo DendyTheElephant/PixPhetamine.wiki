@@ -4,8 +4,18 @@ Artist's view: – A black box created by incomprehensible, colour blind geeks, 
 [Camilla Berglund](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)
 
 ##### Table of Contents  
-[1. Will look like](#1-will-look-like)  
-[1. Will look like](#1-will-look-like)  
+[1 - Will look like](#1-will-look-like)  
+[2 - Philosophy](#2-philosophy)  
+[3 - Architecture](#3-architecture)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1 - Display specifications](#31-display-specifications)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2 - Scene rendering specifications](#32-scene-rendering-specifications)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1 - Materials, textures and buffers](#321-materials-textures-and-buffers)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2 - Static objects: Instancing](#322-static-objects-instancing)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3 - Entities and dynamic elements](#323-entities-and-dynamic-elements)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4 - Animations](#324-animations)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5 - Particle Systems](#325-particle-systems)  
+3.3 Post process specifications
+.. TODO
 
 # 1 Will look like
 Low Poly design:  
