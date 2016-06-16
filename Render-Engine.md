@@ -1,8 +1,12 @@
-> What is an engine?  
+![LowPoly.png](https://bitbucket.org/repo/na6B6g/images/3363935180-LowPoly.png)
+
+> "What is an engine?  
 Programmer's view: – A complex set of software modules, painstakingly created to enable accurate real-time rendering of large sets of 3D-data on our target platform(s)  
-Artist's view: – A black box created by incomprehensible, colour blind geeks, that somehow always renders my artwork incorrectly  
+Artist's view: – A black box created by incomprehensible, color blind geeks, that somehow always renders my artwork incorrectly" 
 [Camilla Berglund](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)
 
+
+___
 ##### Table of Contents  
 [1 - Will look like](#1-will-look-like)  
 [2 - Philosophy](#2-philosophy)  
@@ -16,6 +20,7 @@ Artist's view: – A black box created by incomprehensible, colour blind geeks, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5 - Particle Systems](#325-particle-systems)  
 3.3 Post process specifications
 .. TODO
+___
 
 # 1 Will look like
 Low Poly design:  
