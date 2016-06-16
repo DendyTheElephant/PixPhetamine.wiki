@@ -1,5 +1,9 @@
 ![CodeParadigm.png](https://bitbucket.org/repo/na6B6g/images/555103041-CodeParadigm.png)
 
+> "If you think it's simple, then you have misunderstood the problem."  
+Bjarne Stroustrup
+
+___
 ##### Table of Contents  
 [1 - C++ the CPU side](#1-c-the-cpu-side)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1 Compile time](#11-compile-time)  
@@ -11,6 +15,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 Memory management](#13-memory-management)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.3.1 Custom smart pointers](#131-custom-smart-pointers)  
 [2 - GLSL or the GPU side of the moon](#2-glsl-or-the-gpu-side-of-the-moon)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1 Paralellization matters](#21-parallelization-matters)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2 From CPU-limited to GPU-limited](#22-from-cpu-limited-to-gpu-limited)  
+___
 
 ```
 !!Disclaimer:!!  
@@ -19,9 +26,6 @@ devs (just coming from school). So, here we will discuss
 about our researches and our thoughts about the render 
 engine programming. We try to do our best!
 ```
-> If you think it's simple, then you have misunderstood the problem.  
-Bjarne Stroustrup
-
 
 # 1 - C++ the CPU side
 
