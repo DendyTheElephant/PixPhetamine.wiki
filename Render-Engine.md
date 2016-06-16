@@ -20,9 +20,9 @@ Artist's view: – A black box created by incomprehensible, colour blind geeks, 
 # 1 Will look like
 Low Poly design:  
 ![LowPolyIs.jpg](https://bitbucket.org/repo/na6B6g/images/4139617683-LowPolyIs.jpg)
-Low poly, (easy model creation) with tons of post-processing effects, will run like hell :yum:  
+Low poly, (easy model creation) with tons of post-processing effects, will run like hell :suspect:    
 
-Powers to the shaders:  
+Power to the shaders:  
 [GI low-poly style with shaders](https://www.youtube.com/watch?v=gU4ntL83ET8)  
 [With a few blurring passes](https://www.youtube.com/watch?v=jY9zvPPh95M)  
 
