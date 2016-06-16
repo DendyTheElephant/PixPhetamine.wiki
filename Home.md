@@ -6,8 +6,6 @@ Le projet **Pixphetamine** est un projet visant à développer à des buts éduc
 Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [que voici](Documentation), bonne lecture.
 
 ## Collaborateurs:
-```
-Daniel Huc (aka DendyTheElephant)
-Henry Lefèvre (aka Henry38)
-```
+:fr: **Daniel Huc** (aka DendyTheElephant)  
+:fr: **Henry Lefèvre** (aka Henry38)  
 
