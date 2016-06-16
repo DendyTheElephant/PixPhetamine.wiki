@@ -14,7 +14,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.2 Why don't use Exceptions?](#122-why-dont-use-exceptions)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 Memory management](#13-memory-management)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.3.1 Custom smart pointers](#131-custom-smart-pointers)  
-[2 - GLSL or the GPU side of the moon](#2-glsl-or-the-gpu-side-of-the-moon)  
+[2 - GLSL the GPU side](#2-glsl-or-the-gpu-side-of-the-moon)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1 Paralellization matters](#21-parallelization-matters)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2 From CPU-limited to GPU-limited](#22-from-cpu-limited-to-gpu-limited)  
 ___
