@@ -24,7 +24,7 @@ ___
 
 # 1 Will look like
 Low Poly design:  
-![LowPolyIs.jpg](https://bitbucket.org/repo/na6B6g/images/4139617683-LowPolyIs.jpg)
+![snake.png](https://bitbucket.org/repo/na6B6g/images/3851180279-snake.png)
 Low poly, (easy model creation) with tons of post-processing effects, will run like hell :suspect:    
 
 Power to the shaders:  
