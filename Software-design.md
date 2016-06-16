@@ -1,5 +1,9 @@
 ![Architecture.png](https://bitbucket.org/repo/na6B6g/images/2825916946-Architecture.png)
 
+> A good designed code is like:  
+"The kind of codebase that feels like a perfectly appointed luxury hotel festooned with concierges waiting eagerly on your every whim."
+[Robert Nystrom](http://gameprogrammingpatterns.com/architecture-performance-and-games.html)
+
 # Ideas
 [Game Design Patterns](http://gameprogrammingpatterns.com/contents.html)  
 Specific Render engine modern patterns (See Render Engine section)  
