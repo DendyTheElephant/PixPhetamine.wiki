@@ -1,3 +1,5 @@
+![ClarityComesFirst.jpg](https://bitbucket.org/repo/na6B6g/images/197341776-ClarityComesFirst.jpg)
+
 # 1 - Clarity comes first
 ## 1.1 Philosophy
 Use of STL templates is ok and strongly recommended by the way!  
