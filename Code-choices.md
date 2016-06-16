@@ -12,9 +12,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.3.1 Custom smart pointers](#131-custom-smart-pointers)  
 [2 - GLSL or the GPU side of the moon](#2-glsl-or-the-gpu-side-of-the-moon)  
 
-
+```
+!!Disclaimer:!!  
+Senior programmer, please understand that we are just junior devs (coming from school).  
+So here we will discuss about our researches and our thoughts about the render engine programming.  
+We try to make our best!
+```
 > If you think it's simple, then you have misunderstood the problem.  
 Bjarne Stroustrup
+
 
 # 1 - C++ the CPU side
 
