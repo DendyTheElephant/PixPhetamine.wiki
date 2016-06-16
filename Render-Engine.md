@@ -36,7 +36,7 @@ Other indie gems of simplicity and gorgeousness (Simple geometry and fancy):
 
 # 2 Philosophy
 Quick and **simple** introduction to Render Engines [here](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)  
-OpenGL/SDL because cross platform (Unix gaming power)  
+OpenGL/SDL because cross platform (Unix gaming power :penguin:)  
 
 ## 2.1 Low Level Wrapping Rendering
 
