@@ -6,6 +6,14 @@ Le projet **Pixphetamine** est un projet visant à développer à des buts éduc
 Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [que voici](Documentation), bonne lecture.
 
 ## Collaborateurs:
-:fr: **Daniel Huc** (aka DendyTheElephant)  
-:fr: **Henry Lefèvre** (aka Henry38)  
+:fr: **Daniel Huc** (aka @DendyTheElephant)  
+:fr: **Henry Lefèvre** (aka @Henry38)  
 
+## Main TODO List:
+- [x] Wiki creation
+- [ ] Cross compiler/IDE-project configuration
+- [ ] Low Level Wrapper Rendering code
+- [ ] Post Processing Pipline
+- [ ] Data manager (Geometry loader, attributes, textures)
+- [ ] Scene Rendering handler
+- [ ] Little game engine to work with PixPhetamine (for now simple FPS flying camera / one main scene-level)
