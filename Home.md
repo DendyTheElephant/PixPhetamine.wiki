@@ -13,7 +13,7 @@ Le projet est entièrement *documenté* (Doxygen), veuillez consulter la doc [qu
 - [x] Wiki creation
 - [ ] Cross compiler/IDE-project configuration
 - [ ] Low Level Wrapper Rendering code
-- [ ] Post Processing Pipline
-- [ ] Data manager (Geometry loader, attributes, textures)
-- [ ] Scene Rendering handler
+- [ ] Post Processing Pipline code
+- [ ] Data manager (Geometry loader, attributes, textures) specs
+- [ ] Scene Rendering handler code
 - [ ] Little game engine to work with PixPhetamine (for now simple FPS flying camera / one main scene-level)
