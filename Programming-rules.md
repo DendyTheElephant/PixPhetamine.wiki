@@ -18,7 +18,14 @@ Aliases are also used (defined in HInternalTypes.h), to prevent multiple modific
 &nbsp;&nbsp;&nbsp;**~** : Not a OO style file, functional programming (or static functions only) Ex. Utility  
 **U~** : Unique instance class only (Singleton pattern) Ex. UCoreEngine have only one instance in this project  
 **C~** : Standard class (can be instantiated, destroyed, inherited...) Ex. CCamera is classic OO class  
-**H~** : Header declarations only (short files with compile-time initialization) Ex. HInternalTypes references aliases
+**H~** : Header declarations only (short files with compile-time initialization) Ex. HInternalTypes references aliases  
+
+|Prefix | Meaning | Example |
+| ----- | ------- | ------- |
+| **U~** | Unique instance class only (Singleton pattern) | UCoreEngine have only one instance in this project |
+| **C~** | Standard class (can be instantiated, destroyed, inherited...) | CCamera is classic OO class |
+| **H~** | Header declarations only (short files with compile-time initialization) | HInternalTypes references aliases |
+
 ## 2.2 Classes/Structures naming:
 Mostly like files naming  
 **U~** : Unique instance class only (Singleton pattern) Ex. UCoreEngine have only one instance in this project  
