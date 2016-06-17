@@ -45,3 +45,8 @@ Think about IntelliSense...
 
 # 3 - Optimization (compiler friendly)
 ## 3.1 Functions
+```c++
+int main(argc, argv) {
+    return (EXIT_SUCESS);
+}
+```
