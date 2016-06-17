@@ -19,14 +19,6 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2 From CPU-limited to GPU-limited](#22-from-cpu-limited-to-gpu-limited)  
 ___
 
-```
-!!Disclaimer:!!  
-Senior programmer, please understand that we are junior
-devs (just coming from school). So, here we will discuss  
-about our researches and our thoughts about the render 
-engine programming. We try to do our best!
-```
-
 # 1 - C++ the CPU side
 
 ## 1.1 Compile time
