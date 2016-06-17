@@ -19,7 +19,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2.4 Animations](#324-animations)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2.5 Particle Systems](#325-particle-systems)  
 &nbsp;&nbsp;&nbsp;&nbsp;[3.3 Post process specifications](#33-post-process-specifications)  
-[4 - Features](#4-features)
+[4 - Features](#4-features)  
 &nbsp;&nbsp;&nbsp;&nbsp;[4.1 Mesh loader](#41-mesh-loader)  
 &nbsp;&nbsp;&nbsp;&nbsp;[4.2 Post process effects](#42-post-process-effects)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.2.1 Deferred shading](#421-deferred-shading)  
@@ -36,7 +36,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[4.4 Backed Global Illumination](#44-backed-global-illumination)  
 ___
 
-# 1 Will look like
+# 1 - Will look like
 Low Poly design:  
 ![snake.png](https://bitbucket.org/repo/na6B6g/images/3851180279-snake.png)
 Low poly, (easy model creation) with tons of post-processing effects, will run like hell :suspect:    
@@ -53,13 +53,13 @@ Other indie gems of simplicity and gorgeousness (Simple geometry and fancy):
 [Other masterpiece of purity](https://www.youtube.com/watch?v=mU3nNT4rcFg)  
 (Think about WoW... it's very low designed meshes... but it looks awersome)  
 
-# 2 Philosophy
+# 2 - Philosophy
 Quick and **simple** introduction to Render Engines [here](http://www.elmindreda.org/lectures/opengl-lecture2.pdf)  
 OpenGL/SDL because cross platform (Unix gaming power :penguin:)  
 
 ## 2.1 Low Level Wrapping Rendering
 
-# 3 Architecture 
+# 3 - Architecture 
 We can split the render process in three main categories:  
   
 **Display** will initialize the Window (SDL API) with a correct GL context and will check the configuration of the platform, and adapt to it. In this part we can establish main parameters for the rendering like use of VSync, screen dimensions and texture dimensions (maybe from a configuration file?).  
@@ -82,7 +82,7 @@ Batching, Atlases: CPU -> GPU
 ## 3.3 Post process specifications
 Pipeline design
 
-# 4 Features
+# 4 - Features
 ## 4.1 Mesh loader
 ## 4.2 Post process effects
 ### 4.2.1 Deferred shading
