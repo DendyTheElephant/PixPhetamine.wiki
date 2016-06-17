@@ -62,11 +62,11 @@ OpenGL/SDL because cross platform (Unix gaming power :penguin:)
 # 3 - Architecture 
 We can split the render process in three main categories:  
   
-**Display** will initialize the Window (SDL API) with a correct GL context and will check the configuration of the platform, and adapt to it. In this part we can establish main parameters for the rendering like use of VSync, screen dimensions and texture dimensions (maybe from a configuration file?).  
+* **Display** will initialize the Window (SDL API) with a correct GL context and will check the configuration of the platform, and adapt to it. In this part we can establish main parameters for the rendering like use of VSync, screen dimensions and texture dimensions (maybe from a configuration file?).  
   
-**Level/Scene rendering** will be in charge of storing the meshes, and render the 3D geometry from the main camera. This is the smartest part of the rendering engine, because we have to think about some tricks to render the geometry from the locations of the instances of objects of the Game Engine. We need to render the scene with different methods because of batching, we will handle static objects in a different way of dynamic objects or animated objects or particle systems rendering...  
+* **Level/Scene rendering** will be in charge of storing the meshes, and render the 3D geometry from the main camera. This is the smartest part of the rendering engine, because we have to think about some tricks to render the geometry from the locations of the instances of objects of the Game Engine. We need to render the scene with different methods because of batching, we will handle static objects in a different way of dynamic objects or animated objects or particle systems rendering...  
   
-**Post process pipeline** will handle deferred lights in the scene, and fancy post process effects. With use of a sets of frame buffers and shaders, hight level of modularity will be provided. The precise description of this pipeline and the different effects will be described in Features section below.
+* **Post process pipeline** will handle deferred lights in the scene, and fancy post process effects. With use of a sets of frame buffers and shaders, hight level of modularity will be provided. The precise description of this pipeline and the different effects will be described in Features section below.
 
 ## 3.1 Display specifications
 Configuration here
