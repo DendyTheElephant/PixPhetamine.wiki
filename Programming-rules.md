@@ -29,7 +29,7 @@ Mostly like files naming
 | ----- | ------- | ------- |
 | **U~** | Unique instance class only (Singleton pattern) | UCoreEngine have only one instance in this project |
 | **C~** | Standard class (can be instantiated, destroyed, inherited...) | CCamera is classic OO class |
-| **S~** | Standard structure |  |
+| **px~** | Standard structure |  |
 | **E~** | Enumeration collection |  |
 
 ## 2.2 Variables naming:
